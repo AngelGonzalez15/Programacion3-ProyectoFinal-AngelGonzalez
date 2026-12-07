@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="640.0" prefWidth="800.0" spacing="14.0" styleClass="raiz"
+      stylesheets="@estilos.css"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="Controller.PantallaFinController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+
+   <Label styleClass="titulo" text="FIN DE LA PARTIDA" />
+
+   <HBox alignment="CENTER" spacing="10.0">
+      <Label text="PUNTAJE:" />
+      <Label fx:id="lblPuntos" styleClass="dato" text="0" />
+      <Label text="   OLEADA ALCANZADA:" />
+      <Label fx:id="lblOleada" styleClass="dato" text="1" />
+   </HBox>
+
+   <HBox fx:id="cajaNombre" alignment="CENTER" spacing="10.0">
+      <TextField fx:id="txtNombre" onAction="#guardarPuntaje" prefWidth="200.0" promptText="Tu nombre" />
+      <Button fx:id="btnGuardar" onAction="#guardarPuntaje" text="GUARDAR" />
+   </HBox>
+   <Label fx:id="lblMensaje" styleClass="mensaje" />
+
+   <Label styleClass="subtitulo" text="TOP 5" />
+   <Label fx:id="lblTop" styleClass="top" />
+
+   <Button onAction="#reiniciar" text="REINICIAR">
+      <VBox.margin>
+         <Insets top="10.0" />
+      </VBox.margin>
+   </Button>
+   <Button onAction="#volverAlMenu" text="MENU PRINCIPAL" />
+</VBox>

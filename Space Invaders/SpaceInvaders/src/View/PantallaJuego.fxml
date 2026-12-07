@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+
+<BorderPane fx:id="rootPane" styleClass="raiz" stylesheets="@estilos.css"
+            xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.PantallaJuegoController">
+   <top>
+      <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="barra">
+         <Label text="PUNTAJE:" />
+         <Label fx:id="lblPuntaje" styleClass="dato" text="0" />
+         <Label text="   VIDAS:" />
+         <Label fx:id="lblVidas" styleClass="dato" text="3" />
+         <Label text="   OLEADA:" />
+         <Label fx:id="lblOleada" styleClass="dato" text="1" />
+         <Pane HBox.hgrow="ALWAYS" />
+         <Label fx:id="lblEstado" styleClass="mensaje" />
+      </HBox>
+   </top>
+   <center>
+      <Canvas fx:id="canvasJuego" height="600.0" width="800.0" />
+   </center>
+</BorderPane>

@@ -1,0 +1,70 @@
+/* Estilo retro para todas las pantallas */
+
+.raiz {
+    -fx-background-color: black;
+}
+
+.label {
+    -fx-text-fill: white;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 16px;
+}
+
+.titulo {
+    -fx-text-fill: limegreen;
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-text-fill: limegreen;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.dato {
+    -fx-text-fill: yellow;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.mensaje {
+    -fx-text-fill: orange;
+}
+
+.top {
+    -fx-font-size: 18px;
+}
+
+.barra {
+    -fx-background-color: #111111;
+    -fx-padding: 8 16 8 16;
+}
+
+.button {
+    -fx-background-color: transparent;
+    -fx-border-color: limegreen;
+    -fx-border-width: 2px;
+    -fx-text-fill: limegreen;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 18px;
+    -fx-pref-width: 260px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: limegreen;
+    -fx-text-fill: black;
+}
+
+.button:disabled {
+    -fx-opacity: 0.35;
+}
+
+.text-field {
+    -fx-background-color: #111111;
+    -fx-text-fill: white;
+    -fx-border-color: limegreen;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 16px;
+}
